@@ -1,0 +1,45 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment/config files
+.env
+.env.*
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Logs and runtime artifacts
+*.log
+*.out
+*.pid
+*.sqlite3
+frame_log.jsonl
+events.jsonl
+
+# Media and model artifacts
+captures/
+models/
+*.pt
+*.bin
+*.onnx
+*.tflite
+*.task
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test / coverage output
+.pytest_cache/
+.coverage
+htmlcov/

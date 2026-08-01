@@ -1,0 +1,14 @@
+# Computer vision and image processing
+opencv-python==4.10.0
+
+# Hand tracking and pose-related ML tasks
+mediapipe==0.10.14
+
+# YOLO object detection
+ultralytics==8.3.0
+
+# Numerical computing
+numpy==1.26.0
+
+# Audio input/output
+sounddevice==0.4.7
